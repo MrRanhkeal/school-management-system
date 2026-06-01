@@ -32,17 +32,18 @@ cd backend && npm run db:migrate
 npm run dev
 
 # Or individually:
-cd backend  && npm run start   # http://localhost:5001
-cd frontend && npm run start   # http://localhost:5173
+cd backend  && npm start   # http://localhost:5001
+cd frontend && npm start   # http://localhost:5173
 ```
+### 5. Test
 ## Register
 ```bash
-    {
-        "name" : "ranh", 
-        "email" : "kealranh@gmail.com", 
-        "password" : "123456", 
-        "role" : "teacher"
-    }
+{
+    "name" : "ranh", 
+    "email" : "kealranh@gmail.com", 
+    "password" : "123456", 
+    "role" : "teacher"
+}
 ```
 
 ## Demo login
@@ -51,21 +52,21 @@ cd frontend && npm run start   # http://localhost:5173
 
 ## student demo included with you JWT token_key
 ```bash
-    {
-    "name": "la",
-    "email": "la@gmail.com",
-    "password": "la@1234",
+{
+    "name": "ranh",
+    "email": "kealranh@gmail.com",
+    "password": "ranh@1234",
     "student_id": "STU001", 
     "class_id": "",
     "dob": "2002-02-11",
     "gender": "male",
     "phone": "012345678",
     "address": "Phnom Penh, Cambodia",
-    "parent_name": "Mrs. la",
+    "parent_name": "Mr. Ranh",
     "parent_phone": "098765432",
     "enroll_date": "2026-06-01",
     "status": "active"
-    }
+}
 ```
 
 ## API endpoints
@@ -87,8 +88,10 @@ cd frontend && npm run start   # http://localhost:5173
 | GET | /api/grades/report/:id | ✅ | Student report |
 
 
-## Example 
+## Login
+![alt text](image.png)
 
 
 
-
+## Dashboard
+![alt text](image-1.png)
