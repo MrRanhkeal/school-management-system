@@ -47,8 +47,11 @@ cd frontend && npm start   # http://localhost:5173
 ```
 
 ## Demo login
-- Email: `kealranh@school.com`
-- Password: `123456`
+```bash
+{
+    "email" : "kealranh@gmail.com",
+    "password" : "123456"
+}```
 
 ## student demo included with you JWT token_key
 ```bash
