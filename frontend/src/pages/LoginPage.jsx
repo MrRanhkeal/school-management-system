@@ -98,7 +98,7 @@ export default function LoginPage() {
             Welcome back
           </h1>
           <p style={{ color: "var(--text-secondary)", fontSize: 14, marginTop: 6 }}>
-            Sign in to your EduManage account
+            Login to your EduManage account
           </p>
         </div>
 
@@ -132,7 +132,7 @@ export default function LoginPage() {
               className="input"
               type="email"
               name="email"
-              placeholder="you@school.com"
+              placeholder="@gmail.com"
               value={form.email}
               onChange={handleChange}
             />
@@ -192,7 +192,7 @@ export default function LoginPage() {
               <span className="spinner" />
             ) : (
               <>
-                <LogIn size={16} /> Sign In
+                <LogIn size={16} /> Login
               </>
             )}
           </button>

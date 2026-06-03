@@ -1,3 +1,0 @@
-Error: Duplicate entry 'STU001' for key 'students.uq_students_sid' + 2026-05-31 14:11:53 
-Error: Cannot add or update a child row: a foreign key constraint fails (`school`.`students`, CONSTRAINT `fk_students_class` FOREIGN KEY (`class_id`) REFERENCES `classes` (`id`) ON DELETE SET NULL) + 2026-05-31 14:43:36 
-Error: Cannot add or update a child row: a foreign key constraint fails (`school`.`students`, CONSTRAINT `fk_students_class` FOREIGN KEY (`class_id`) REFERENCES `classes` (`id`) ON DELETE SET NULL) + 2026-05-31 16:08:10 

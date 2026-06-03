@@ -248,7 +248,7 @@ export default function RegisterPage() {
               className="input"
               type="text"
               name="name"
-              placeholder="John Smith"
+              placeholder="Input your name"
               value={form.name}
               onChange={handleChange}
             />
@@ -263,7 +263,7 @@ export default function RegisterPage() {
               className="input"
               type="email"
               name="email"
-              placeholder="you@school.edu"
+              placeholder="@gmail.com"
               value={form.email}
               onChange={handleChange}
             />
